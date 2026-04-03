@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Experiments</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Experiments</h1>
+
+<button onclick="goHome()">Back</button>
+
+<div class="exp-list">
+  <div class="card" onclick="openDoubleSlit()">
+    Youngs Double Slit Experiment
+  </div>
+  <div class="card" onclick="openSolarsystems()">
+    Solar System Kepler’s laws
+  </div>
+   <div class="card" onclick="openMindMap()">
+    Particle Classification
+  </div>
+</div>
+
+<script>
+function goHome() {
+  window.location.href = "/";
+}
+
+function openDoubleSlit() {
+  window.location.href = "/experiments/double-slit/index.html";
+}
+
+function openSolarsystems() {
+  window.location.href = "/experiments/solar-system/index.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+.exp-list {
+  margin-top: 40px;
+}
+
+.card {
+  background: #222;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.card:hover {
+  background: #444;
+}

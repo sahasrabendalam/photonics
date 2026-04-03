@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Particle Physics Mind Map</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="home">
+  <h1>Particle Physics</h1>
+  <p>Click below to explore the particle classification mind map.</p>
+  <button onclick="showMindMap()">Open Mind Map</button>
+</div>
+
+<div id="mindmap" class="hidden">
+  <h1>Particle Physics</h1>
+
+  <div class="map">
+    <!-- SVG for lines -->
+    <svg id="lines">
+      <defs>
+         <marker id="arrow" markerWidth="10" markerHeight="10"
+            refX="10" refY="3" orient="auto">
+         <path d="M0,0 L0,6 L9,3 z" fill="black" />
+         </marker>
+      </defs>
+    </svg>
+
+    <!-- Nodes -->
+    <div id="particles" class="node center">Particles</div>
+
+    <div id="hadrons" class="node hadrons" onclick="showPage('hadrons')">Hadrons</div>
+    <div id="leptons" class="node leptons" onclick="showPage('leptons')">Leptons</div>
+
+    <div id="baryons" class="node baryons">Baryons</div>
+    <div id="mesons" class="node mesons">Mesons</div>
+
+    <div id="electrons" class="node electrons">Electrons</div>
+    <div id="muons" class="node muons">Muons</div>
+    <div id="tau" class="node tau">Tau</div>
+    <div id="neutrinos" class="node neutrinos">Neutrinos</div>
+  </div>
+
+  <button onclick="goHome()">Back</button>
+</div>
+
+<div id="content" class="hidden"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

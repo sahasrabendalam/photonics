@@ -1,0 +1,93 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.hidden {
+  display: none;
+}
+
+.map {
+  position: relative;
+  width: 1200px;
+  height: 600px;
+  margin: auto;
+}
+
+#lines {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.node {
+  position: absolute;
+  padding: 10px 15px;
+  border-radius: 12px;
+  color: white;
+  font-size: 14px;
+}
+
+/* CENTER */
+.center {
+  top: 260px;
+  left: 550px;
+  background: purple;
+}
+
+/* LEFT SIDE */
+.hadrons {
+  top: 180px;
+  left: 350px;
+  background: mediumpurple;
+}
+
+.baryons {
+  top: 80px;
+  left: 150px;
+  background: violet;
+}
+
+.mesons {
+  top: 350px;
+  left: 150px;
+  background: deeppink;
+}
+
+/* RIGHT SIDE */
+.leptons {
+  top: 180px;
+  left: 750px;
+  background: hotpink;
+}
+
+.electrons {
+  top: 80px;
+  left: 1000px;
+  background: pink;
+}
+
+.muons {
+  top: 180px;
+  left: 1050px;
+  background: deeppink;
+}
+
+.tau {
+  top: 300px;
+  left: 1000px;
+  background: crimson;
+}
+
+.neutrinos {
+  top: 420px;
+  left: 750px;
+  background: lightpink;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}

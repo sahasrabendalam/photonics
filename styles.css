@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+
+/* Apply background to HOME directly */
+#home {
+  height: 100vh;
+
+  background: url("Photonics1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* Basic button */
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007BFF; /* blue */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Experiments screen styling */
+#experiments {
+  height: 100vh;
+  background: #111; /* black */
+  padding-top: 40px;
+  color: white; /* makes text readable */
+}
+
+/* Cards layout */
+
+.cards {
+  display: block;
+}
+
+.card {
+  margin-bottom: 20px;
+}
+
+.card:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+h1 {
+  font-size: 3rem;
+}
+
+button:hover {
+  background-color: #0056b3; /* darker blue on hover */
+}
